@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Battle Arena 2D</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section id="startScreen" class="overlay visible">
+        <div class="panel animated-pop">
+          <h1>Battle Arena 2D</h1>
+          <p>Move with <strong>WASD</strong>, aim with your mouse, and click to fire.</p>
+          <p>Press <strong>P</strong> anytime to pause.</p>
+          <button id="startButton" class="btn primary">Start Battle</button>
+        </div>
+      </section>
+
+      <section id="gameOverScreen" class="overlay hidden">
+        <div class="panel animated-pop">
+          <h2>Game Over</h2>
+          <p id="finalScore">Score: 0</p>
+          <p id="bestScore">High Score: 0</p>
+          <button id="restartButton" class="btn danger">Restart</button>
+        </div>
+      </section>
+
+      <section id="pauseScreen" class="overlay hidden">
+        <div class="panel">
+          <h2>Paused</h2>
+          <p>Press <strong>P</strong> to resume.</p>
+        </div>
+      </section>
+
+      <header class="hud">
+        <div class="hud-left">
+          <div class="scoreboard">
+            <span>Score: <strong id="score">0</strong></span>
+            <span>High: <strong id="highScore">0</strong></span>
+            <span>Level: <strong id="level">1</strong></span>
+          </div>
+          <div class="health-container">
+            <span>Health</span>
+            <div class="health-track">
+              <div id="healthFill" class="health-fill"></div>
+            </div>
+          </div>
+        </div>
+        <div class="hud-right">
+          <button id="musicToggle" class="btn">Music: Off</button>
+        </div>
+      </header>
+
+      <canvas id="gameCanvas" width="960" height="540" aria-label="Battle arena"></canvas>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
